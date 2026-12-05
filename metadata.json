@@ -1,0 +1,6 @@
+{
+  "name": "LUMEN",
+  "description": "LUMEN — Modern Lifestyle & Precision Electronics Storefront with AI Product Assistant and Admin Suite",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
