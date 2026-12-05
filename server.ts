@@ -1,7 +1,7 @@
+import 'dotenv/config';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import dotenv from 'dotenv';
 import { z } from 'zod';
 import { GoogleGenAI, Type, ThinkingLevel } from '@google/genai';
 import { AI_CONFIG } from './src/lib/aiConfig.ts';
@@ -9,8 +9,6 @@ import { isSafeImageUrl, sanitizeText } from './src/lib/format.ts';
 import { requireAdmin, requireAuth, type AuthRequest } from './src/middleware/auth.ts';
 import { getAllUsersFromDb, updateUserProfileInDb } from './src/db/users.ts';
 import { storeRepo } from './src/db/storeRepo.ts';
-
-dotenv.config();
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
